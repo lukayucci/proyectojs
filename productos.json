@@ -1,0 +1,37 @@
+[
+  {
+    "id": "libro-1",
+    "nombre": "Cien años de soledad",
+    "precio": 21000,
+    "imagen": "https://covers.openlibrary.org/b/isbn/9780307474728-L.jpg",
+    "descripcion": "La obra maestra de Gabriel García Márquez que mezcla realismo mágico y memoria colectiva."
+  },
+  {
+    "id": "libro-2",
+    "nombre": "El principito",
+    "precio": 14500,
+    "imagen": "https://covers.openlibrary.org/b/isbn/9780156012195-L.jpg",
+    "descripcion": "Una fábula universal sobre la amistad, la humanidad y los grandes misterios desde la mirada de un niño."
+  },
+  {
+    "id": "libro-3",
+    "nombre": "Sapiens: De animales a dioses",
+    "precio": 23800,
+    "imagen": "https://covers.openlibrary.org/b/isbn/9780062316110-L.jpg",
+    "descripcion": "Un recorrido audaz por la historia de la especie humana, desde el Paleolítico hasta la era moderna."
+  },
+  {
+    "id": "libro-4",
+    "nombre": "1984",
+    "precio": 18900,
+    "imagen": "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg",
+    "descripcion": "La distopía clásica de George Orwell que sigue siendo una advertencia poderosa sobre el control y la verdad."
+  },
+  {
+    "id": "libro-5",
+    "nombre": "La sombra del viento",
+    "precio": 17200,
+    "imagen": "https://covers.openlibrary.org/b/id/10107644-L.jpg",
+    "descripcion": "Una novela apasionante de intriga literaria ambientada en la Barcelona de posguerra."
+  }
+]

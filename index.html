@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Librería NovaShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__brand">
+      <span class="site-header__logo">Nova</span>
+      <p class="site-header__subtitle">Librería boutique de lectura inspiradora</p>
+    </div>
+    <button class="site-header__cart-button" id="toggle-cart" aria-label="Abrir carrito">
+      <i class="fa-solid fa-shopping-cart"></i>
+      <span class="site-header__cart-count" id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main class="page-content">
+    <section class="hero">
+      <div class="hero__content">
+        <span class="hero__eyebrow">Colección seleccionada</span>
+        <h1 class="hero__title">Lecturas con diseño, emoción y alma.</h1>
+        <p class="hero__description">Descubrí una librería digital con estilo orgánico y una experiencia de compra fluida. Elegí tu próxima historia desde un catálogo curado y acompaña el proceso con un carrito inteligente.</p>
+      </div>
+    </section>
+
+    <section class="catalog" id="product-list" aria-label="Catálogo de libros">
+    
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cart-panel" aria-label="Resumen del carrito">
+    <div class="cart-panel__header">
+      <h2 class="cart-panel__title">Tu carrito</h2>
+      <button class="cart-panel__close" id="close-cart" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="cart-panel__body" id="cart-items">
+      <p class="cart-panel__empty">Tu carrito está vacío. Agrega un libro para comenzar.</p>
+    </div>
+    <div class="cart-panel__footer">
+      <div class="cart-panel__total">
+        <span>Total</span>
+        <strong id="cart-total">$0.00</strong>
+      </div>
+      <button class="cart-panel__checkout" id="checkout-button">
+        <i class="fa-brands fa-whatsapp"></i>
+        Finalizar Compra
+      </button>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
